@@ -37,11 +37,11 @@ footer{border-top:1px solid var(--line);padding-top:20px;padding-bottom:35px;col
 <section class="card"><h3>Additional · GPS anomaly</h3><p>Compare live SITL reference telemetry with a synthetic shadow-GPS offset. The synthetic value is not injected into the flight controller.</p></section>
 </div>
 <h2>Launch the actual Gazebo simulation</h2>
-<div class="step"><div class="num">1</div><div><strong>Start Gazebo Sim 8</strong><pre>cd ~/scout---X---extended-
+<div class="step"><div class="num">1</div><div><strong>Start Gazebo Sim 8</strong><pre>cd ~/SCOUT-X-EXTENDED
 bash simulation/run_gazebo.sh</pre></div></div>
-<div class="step"><div class="num">2</div><div><strong>Start ArduCopter SITL in another Ubuntu terminal</strong><pre>cd ~/scout---X---extended-
+<div class="step"><div class="num">2</div><div><strong>Start ArduCopter SITL in another Ubuntu terminal</strong><pre>cd ~/SCOUT-X-EXTENDED
 bash simulation/run_sitl.sh</pre><p>At MAV&gt;, verify that output includes 127.0.0.1:14550. Add it with <code>output add 127.0.0.1:14550</code> if required.</p></div></div>
-<div class="step"><div class="num">3</div><div><strong>Connect SCOUT-X telemetry monitor</strong><pre>cd ~/scout---X---extended-
+<div class="step"><div class="num">3</div><div><strong>Connect SCOUT-X telemetry monitor</strong><pre>cd ~/SCOUT-X-EXTENDED
 source ~/venv-ardupilot/bin/activate
 PYTHONPATH=live_demo python3 -m scoutx_live status --connect udp:127.0.0.1:14550</pre></div></div>
 <div class="step"><div class="num">4</div><div><strong>Run a project case</strong><pre>bash simulation/run_case.sh case1-command
@@ -49,7 +49,7 @@ bash simulation/run_case.sh case2-gcs-loss
 bash simulation/run_case.sh case3-critical-hijack</pre><p>Run one case at a time. Case 1 requires typing SITL to confirm that the target is the simulator.</p></div></div>
 <h2>Source and run instructions</h2>
 <p>Full prerequisites, scenario limitations, and logging details are documented in the repository.</p>
-<div class="links"><a href="https://github.com/monika14r-m/scout---X---extended-">GitHub source repository ↗</a><a href="https://github.com/monika14r-m/scout---X---extended-/tree/main/simulation">Simulation launch files ↗</a><a href="https://github.com/monika14r-m/scout---X---extended-/tree/main/live_demo">SCOUT-X MAVLink package ↗</a></div>
+<div class="links"><a href="https://github.com/rynax-rei/SCOUT-X-EXTENDED">GitHub source repository ↗</a><a href="https://github.com/rynax-rei/SCOUT-X-EXTENDED/tree/main/simulation">Simulation launch files ↗</a><a href="https://github.com/rynax-rei/SCOUT-X-EXTENDED/tree/main/live_demo">SCOUT-X MAVLink package ↗</a></div>
 </main>
 <footer>SCOUT-X · Secure Commands and Operations for UAV Telemetry-eXtended · Simulation-only research environment</footer>
 </body></html>

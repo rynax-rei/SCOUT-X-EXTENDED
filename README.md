@@ -4,7 +4,7 @@ SCOUT-X is a simulation-first UAV security project using an Iris aircraft in Gaz
 
 ## Project simulation page
 
-**[Open the SCOUT-X project page](https://monika14r-m.github.io/scout---X---extended-/)**
+**[Open the SCOUT-X project page](https://rynax-rei.github.io/SCOUT-X-EXTENDED/)**
 
 The project page documents how to launch the actual Gazebo + ArduPilot simulation. It intentionally contains no browser-drawn drone animation and does not claim to stream a live Gazebo session. Gazebo runs on the project workstation; GitHub Pages hosts the project documentation and launch instructions.
 
@@ -60,4 +60,4 @@ Real Gazebo recordings should be captured from the simulator and added under `do
 - `index.html` — GitHub Pages project page
 - `.github/workflows/pages.yml` — GitHub Pages deployment workflow
 
-**Source:** https://github.com/monika14r-m/scout---X---extended-
+**Source:** https://github.com/rynax-rei/SCOUT-X-EXTENDED

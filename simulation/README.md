@@ -18,14 +18,14 @@ Open three Ubuntu terminals (not Windows CMD).
 ### Terminal 1 — Gazebo renderer
 
 ~~~bash
-cd ~/scout---X---extended-
+cd ~/SCOUT-X-EXTENDED
 bash simulation/run_gazebo.sh
 ~~~
 
 ### Terminal 2 — ArduCopter SITL and MAVProxy
 
 ~~~bash
-cd ~/scout---X---extended-
+cd ~/SCOUT-X-EXTENDED
 bash simulation/run_sitl.sh
 ~~~
 
@@ -44,7 +44,7 @@ output add 127.0.0.1:14550
 ### Terminal 3 — SCOUT-X telemetry monitor
 
 ~~~bash
-cd ~/scout---X---extended-
+cd ~/SCOUT-X-EXTENDED
 source ~/venv-ardupilot/bin/activate
 python3 -m pip install -r live_demo/requirements.txt
 PYTHONPATH=live_demo python3 -m scoutx_live status --connect udp:127.0.0.1:14550
